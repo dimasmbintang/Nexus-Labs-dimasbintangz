@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS LAB",
+  "description": "Personal productivity and technology workspace for a physics student developing skills in Physics, AI, Web Development, Web3, computational physics, research, and career development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
